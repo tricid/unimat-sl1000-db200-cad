@@ -153,9 +153,9 @@ The model stays as it is until this is measured.
 | Detail | Model now | What we know |
 |---|---|---|
 | Balls in each bearing | 10 balls, 4.4 mm | Ball size is scaled from a drawing, the count is a guess |
-| Groove in the center | 6.5 mm | Not given on the sketch it was drawn from |
+| Center, overall length | 24.35 mm | From another owner's sketch. Its end was hidden in the scan |
 
-**What to check:** Count the balls in an open E13 bearing, and measure the groove on a center.
+**What to check:** Count the balls in an open E13 bearing, and measure a center end to end.
 
 ## Round motor and bracket: lower half and mounting holes
 

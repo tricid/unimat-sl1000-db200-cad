@@ -26,6 +26,7 @@ These are the details I couldn't measure, or haven't yet. Each one lists the siz
 - [Circular saw: hidden holes and threads](#circular-saw-hidden-holes-and-threads)
 - [Slow speed bracket: idler bore and slit](#slow-speed-bracket-idler-bore-and-slit)
 - [Power feed: measure a real one](#power-feed-measure-a-real-one)
+- [Lathe dog and milling table clamp: a few small details](#lathe-dog-and-milling-table-clamp-a-few-small-details)
 
 ## Spindle: is the hole tapered or straight at each end?
 
@@ -383,3 +384,18 @@ The model stays as it is until this is measured.
 | Disc spring | Position is a guess | Hidden in the drawing |
 
 **What to check:** I don't have one of these. It's drawn from Emco's assembly drawing, good to about 0.5 mm. If you own one, any measurement helps, and the tooth counts and shaft diameter help most.
+
+## Lathe dog and milling table clamp: a few small details
+
+**Where:** `accessories/lathe-dog`, `accessories/1210-milling-table/milling_clamp`
+
+| Detail | Model now | What we know |
+|---|---|---|
+| Dog, screw hole | M5, threaded right through | The screw was in it |
+| Dog screw, chamfer at the tip | 0.5 mm | A guess |
+| Clamp, width | 20 mm | Only one side was scanned, 10.0 from the center of the screw |
+| Clamp, screw hole | M6, threaded right through | The screw was in it |
+| Clamp, edge rounding | 0.3 mm | A guess from the scan |
+| Clamp's bolt, washer and nut | The toolpost's, as stand-ins | I haven't measured the originals |
+
+**What to check:** Measure across the clamp. Take the screw out of the dog and the clamp and see if the threads run right through. If you have the clamp's own bolt, washer and nut, measure those too.

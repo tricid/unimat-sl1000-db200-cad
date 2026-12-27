@@ -256,6 +256,8 @@ Folders start with the 1969 US catalog number, where there is one. Click a pictu
 </tr>
 <tr>
 <td align="center" width="25%"><a href="accessories/grinding-wheel-arbor/arbor_assembly.stl"><img src="accessories/grinding-wheel-arbor/arbor_assembly.png" width="200" alt="Grinding wheel arbor"></a><br><sub>Grinding wheel arbor</sub></td>
+<td align="center" width="25%"><a href="accessories/1210-milling-table/milling_clamp_assembly.stl"><img src="accessories/1210-milling-table/milling_clamp_assembly.png" width="200" alt="Milling table clamp"></a><br><sub>Milling table clamp</sub></td>
+<td align="center" width="25%"><a href="accessories/lathe-dog/lathe_dog_assembly.stl"><img src="accessories/lathe-dog/lathe_dog_assembly.png" width="200" alt="Lathe dog"></a><br><sub>Lathe dog</sub></td>
 </tr>
 </table>
 
@@ -264,24 +266,26 @@ Folders start with the 1969 US catalog number, where there is one. Click a pictu
 | `1060-jointer` | Jointer (Moulding Spindle). It works as a small shaper on the vertical column | Table, fence, cutter, screws, washers and badge |
 | `1080-jigsaw` | Jigsaw (Fret and Sabre Saw) | Everything except the blade |
 | `1115-grinding-wheel-guard` | Guard for grinding wheels up to 2-1/2 in. It clamps on the end of the spindle sleeve | Guard, plus a stand-in clamp screw |
-| `1210-milling-table` | Milling table with three T-slots | Table |
+| `1210-milling-table` | Milling table with three T-slots, and its hold-down clamp | Table and clamp with its screw. The bolt, washer and nut in the clamp assembly are the toolpost's, as stand-ins |
 | `1240-circular-saw` | Circular saw attachment, with a rip fence and guard | Whole attachment except the blade |
 | `1280-slow-speed-bracket` | Motor bracket with two idlers | Bracket only, no belts |
 | `1290-power-feed` | Power feed (automatic feed) | Whole attachment. **Not measured from a real one**, except the spindle nut. See [How accurate it is](#how-accurate-it-is) |
 | `1311-raising-block` | Raising block that goes between the base and the headstock to lift the spindle 20 mm | Whole part |
 | `grinding-wheel-arbor` | Holds a grinding wheel on the spindle nose (factory parts 40, 41 and 42) | Body, clamp washer and hollow screw |
+| `lathe-dog` | Lathe dog, for turning between centers. It came with the lathe | Dog and its screw |
 
 | Folder | Files |
 |---|---|
 | `1060-jointer` | jointer_assembly (open this to see it put together), jointer_table, jointer_fence, jointer_cutter, jointer_fence_screw (2), jointer_clamp_screw, jointer_washer (2), jointer_badge |
 | `1080-jigsaw` | jigsaw_assembly (open this to see it put together), jigsaw_table, jigsaw_table_crosshatch (the same table with the cast cross-hatch pattern drawn), jigsaw_bow, jigsaw_guide_rod, jigsaw_guide_sleeve, jigsaw_brass_guide, jigsaw_clamp_plate, jigsaw_bracket, jigsaw_saw_bar, jigsaw_clamp_block, jigsaw_connecting_rod, jigsaw_eccentric, jigsaw_bearing_6000, jigsaw_snap_ring_26, jigsaw_pin_6x22, jigsaw_pin_4x60, jigsaw_screw_m6x10, jigsaw_screw_m6x20 (2), jigsaw_screw_m6x25 (5), jigsaw_screw_m6x30 |
 | `1115-grinding-wheel-guard` | guard_assembly (open this to see it put together), grinding_wheel_guard, guard_clamp_screw |
-| `1210-milling-table` | milling_table |
+| `1210-milling-table` | milling_table, milling_clamp_assembly (open this to see the clamp put together), milling_clamp. It also uses jigsaw_screw_m6x20 and the toolpost's T-bolt, washer and nut |
 | `1240-circular-saw` | saw_assembly (open this to see it put together), saw_table, saw_table_crosshatch (the same table with the cast cross-hatch pattern drawn), saw_fence, saw_fence_screw, saw_guard, saw_guard_strip, saw_guard_pin, saw_arbor, saw_arbor_screw, saw_bracket, saw_t_nut (2). It also uses the grinding wheel arbor's washer and a few of the lathe's screws and nuts, and jigsaw_pin_4x60 locks the arbor on the spindle |
 | `1280-slow-speed-bracket` | motor_bracket_two_idler |
 | `1290-power-feed` | power_feed_assembly (open this to see it put together), power_feed_nut, feed_base_plate_left, feed_base_plate_right, feed_bearing_block (2), feed_bushing (2), feed_oiler (2), feed_shaft, feed_shaft_pin (2), feed_pulley, feed_belt, feed_worm, feed_worm_wheel_shaft, feed_pinion_gear, feed_swing_arm, feed_arm_spring, feed_disc_spring, feed_cam_stud, feed_cam_lever, feed_ball_knob, feed_handwheel_toothed, feed_ring_8, feed_ring_14, feed_roll_pin (2), feed_screw_m4x8 (2), feed_screw_m6x16 (2), feed_washer_m4 (2) |
 | `1311-raising-block` | raising_block |
 | `grinding-wheel-arbor` | arbor_assembly (open this to see it put together), arbor_body, arbor_washer, arbor_screw |
+| `lathe-dog` | lathe_dog_assembly (open this to see it put together), lathe_dog, lathe_dog_screw |
 
 `power_feed_assembly` uses the same zero point as `unimat_lathe`, so it lines up without moving. It also uses four of the lathe's `saddle_lock_screw`, and its `dome_nut` and `crank_handle`. On the lathe it replaces the leadscrew handwheel, and `power_feed_nut` replaces the plain spindle nut.
 
@@ -334,13 +338,14 @@ To add a part, put a row in the first table and say whether it has been tried.
 | **Milling column** | Both clamp screws | Column and adaptor: center drill hole, hidden chamber ([#12](https://github.com/tricid/unimat-sl1000-db200-cad/issues/12)) |
 | **Jointer** | Table, fence, fence screws, badge | Clamp screw, washers, cutter: length, holes, thread depth ([#13](https://github.com/tricid/unimat-sl1000-db200-cad/issues/13)) |
 | **Jigsaw** | Bracket, clamp plate, brass guide, connecting rod, saw bar, pins, bearing, screws | Table, bow, guide rod and sleeve, eccentric, clamp block: a few hidden details ([#15](https://github.com/tricid/unimat-sl1000-db200-cad/issues/15)) |
-| **Milling table** | Everything but one small blind hole | Nothing |
+| **Milling table** | Table, except one small blind hole | Clamp: width, edge rounding, screw hole ([details](open_checks.md#lathe-dog-and-milling-table-clamp-a-few-small-details)) |
 | **Circular saw** | Bracket | Table, fence, thumbscrew, guard, guard strip and pin, arbor and its screw, T-nut: hidden threads and holes ([#16](https://github.com/tricid/unimat-sl1000-db200-cad/issues/16)) |
 | **Raising block** | All of it | Nothing |
 | **Grinding wheel guard** | Everything but the screw hole | Clamp screw: the original was missing ([#14](https://github.com/tricid/unimat-sl1000-db200-cad/issues/14)) |
 | **Grinding wheel arbor** | None | All three parts: edge roundings, one hidden hole ([#14](https://github.com/tricid/unimat-sl1000-db200-cad/issues/14)) |
 | **Slow speed bracket** | None | Bracket: idler bore, slit ([#6](https://github.com/tricid/unimat-sl1000-db200-cad/issues/6)) |
 | **Power feed** | Nut | Everything else: drawn from Emco's drawing ([#17](https://github.com/tricid/unimat-sl1000-db200-cad/issues/17)) |
+| **Lathe dog** | None | Dog and its screw: threaded hole, screw tip ([details](open_checks.md#lathe-dog-and-milling-table-clamp-a-few-small-details)) |
 
 The numbers link to the [issue](https://github.com/tricid/unimat-sl1000-db200-cad/issues) for each check. They are all on the [open checks](open_checks.md) page too, with the size in the model, what I know so far, and what to measure. If you have one of these parts apart, a reading in its issue helps a lot. The notes on each size inside the `.sc` files say where it came from, and guesses are marked ESTIMATE or NOT MEASURED.
 

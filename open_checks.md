@@ -1,10 +1,9 @@
 # What still needs measuring
 
-These are the details I couldn't measure, or haven't yet. Each one lists the size in the model, what I know so far, and what to check. Most are small. If you have one of these parts apart, a reading helps a lot, along with which lathe it came from. Post it in the issue linked under that part, or in a new one if there isn't one yet.
+These are the details I couldn't measure, or haven't yet. Each one lists the size in the model, what I know so far, and what to check. Most are small. If you have one of these parts apart, a reading helps a lot, along with which lathe it came from. Post it in the issue linked under that part, or in a new one if there isn't one open.
 
 - [Spindle: how wide is the hole at each end and in the middle?](#spindle-how-wide-is-the-hole-at-each-end-and-in-the-middle)
-- [Base: leadscrew hole and the inside of the tailstock-end foot](#base-leadscrew-hole-and-the-inside-of-the-tailstock-end-foot)
-- [Bed bars: confirm the overall length](#bed-bars-confirm-the-overall-length)
+- [Base: mounting hole spacing](#base-mounting-hole-spacing)
 - [Leadscrew: plain end and two lengths](#leadscrew-plain-end-and-two-lengths)
 - [Saddle: hidden parts of the underside](#saddle-hidden-parts-of-the-underside)
 - [Cross slide table: feed screw thread and top height](#cross-slide-table-feed-screw-thread-and-top-height)
@@ -45,43 +44,29 @@ A real dead center goes fully into the spindle from both ends and is loose, so t
 
 **What to check:** Does a 7 mm drill shank slide right through? Measure the hole at both ends, how deep the wider mouth at the chuck end goes, and how far a center sticks out when it's pushed in hard.
 
-## Base: leadscrew hole and the inside of the tailstock-end foot
+## Base: mounting hole spacing
 
-**Issue:** [#2](https://github.com/tricid/unimat-sl1000-db200-cad/issues/2)
+**Issue:** None open. If you have a reading, [start a new one](https://github.com/tricid/unimat-sl1000-db200-cad/issues/new).
 
 **Where:** `parts/bed/unimat_base`
 
 | Detail | Model now | What we know |
 |---|---|---|
-| Leadscrew hole through the foot | 5.2 mm | The scan reads 4.6, but the leadscrew's M5 end has to pass through |
-| How far up the hollow goes beside that hole | 1 mm above the leadscrew's axis | The scans can't see the top of it |
 | Mounting hole spacing along the bed | 348 mm | Emco's published figure, not confirmed. The scan reads 349 |
 
-**What to check:** If you have calipers long enough, measure between the centers of the mounting holes, along the bed. With the leadscrew out, measure the hole through the foot. Then look up into the foot from below and measure how deep the hollow is on each side of the hole.
-
-## Bed bars: confirm the overall length
-
-**Issue:** [#2](https://github.com/tricid/unimat-sl1000-db200-cad/issues/2)
-
-**Where:** `parts/bed/unimat_bed_bar`
-
-| Detail | Model now | What we know |
-|---|---|---|
-| Overall length | 325 mm | From an older model. It fits the scan of the assembled lathe, but no caliper reading yet |
-
-**What to check:** Measure one bar end to end.
+**What to check:** If you have calipers long enough, measure between the centers of the mounting holes, along the bed.
 
 ## Leadscrew: plain end and two lengths
 
-**Issue:** [#2](https://github.com/tricid/unimat-sl1000-db200-cad/issues/2)
+**Issue:** None open. If you have a reading, [start a new one](https://github.com/tricid/unimat-sl1000-db200-cad/issues/new).
 
 **Where:** `parts/bed/leadscrew`
 
 | Detail | Model now | What we know |
 |---|---|---|
-| Plain part inside the foot | 5 mm | Hidden in every scan |
+| Plain part inside the foot | 5 mm | Hidden in every scan. The hole it turns in measures about 5 mm |
 | Relief next to the thread | 4.7 mm | Only just visible in a photo |
-| Shoulder to the plain end | 35.95 mm | From a scan, good to about 0.5 |
+| Shoulder to the plain end | 35.95 mm | From a photo of another lathe's leadscrew, good to about 0.5 |
 | Shoulder to the threaded end | 206.6 mm | From a scan, good to about 0.5 |
 
 **What to check:** With the leadscrew out, measure both diameters and both lengths.

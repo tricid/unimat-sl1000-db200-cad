@@ -38,9 +38,9 @@ A real dead center goes fully into the spindle from both ends and is loose, so t
 
 | Detail | Model now | What we know |
 |---|---|---|
-| Chuck end | Straight, 7.25 mm, 16.4 mm deep | A 7.17 mm shank fits loosely. The first few mm read 7.9 to 8 mm, wider than the model. Published: about 7.2 mm |
-| Middle | 6.4 mm | Published: 6.35 to 6.5 mm. It may be wider, all the way through |
-| Pulley end | Straight, 7.25 mm, 16.4 mm deep | A 7.17 mm shank fits loosely |
+| Chuck end | Straight, 7.25 mm, 16.4 mm deep | A 7.17 mm shank fits loosely. The first few mm read 7.9 to 8 mm, wider than the model. Other lathes measured about 7.2 mm |
+| Middle | 6.4 mm | Scaled from another owner's drawing. The 1971 manual says it takes 1/4 in (6.35 mm) stock. It may be wider, all the way through |
+| Pulley end | Straight, 7.25 mm, 16.4 mm deep | A 7.17 mm shank fits loosely. Another lathe measured 6.5 mm |
 | Center in the spindle | Sticks out 11.2 mm | Assumed to stop against the face, like in the tailstock |
 
 **What to check:** Does a 7 mm drill shank slide right through? Measure the hole at both ends, how deep the wider mouth at the chuck end goes, and how far a center sticks out when it's pushed in hard.

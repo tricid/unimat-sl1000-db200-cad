@@ -1,8 +1,8 @@
 # What still needs measuring
 
-These are the details I couldn't measure, or haven't yet. Each one lists the size in the model, what I know so far, and what to check. Most are small. If you have one of these parts apart, a reading helps a lot, along with which lathe it came from. Post it in the issue linked under that part.
+These are the details I couldn't measure, or haven't yet. Each one lists the size in the model, what I know so far, and what to check. Most are small. If you have one of these parts apart, a reading helps a lot, along with which lathe it came from. Post it in the issue linked under that part, or in a new one if there isn't one yet.
 
-- [Spindle: is the hole tapered or straight at each end?](#spindle-is-the-hole-tapered-or-straight-at-each-end)
+- [Spindle: how wide is the hole at each end and in the middle?](#spindle-how-wide-is-the-hole-at-each-end-and-in-the-middle)
 - [Base: leadscrew hole and the inside of the tailstock-end foot](#base-leadscrew-hole-and-the-inside-of-the-tailstock-end-foot)
 - [Bed bars: confirm the overall length](#bed-bars-confirm-the-overall-length)
 - [Leadscrew: plain end and two lengths](#leadscrew-plain-end-and-two-lengths)
@@ -10,7 +10,7 @@ These are the details I couldn't measure, or haven't yet. Each one lists the siz
 - [Cross slide table: feed screw thread and top height](#cross-slide-table-feed-screw-thread-and-top-height)
 - [Toolpost and T-bolt: hidden details](#toolpost-and-t-bolt-hidden-details)
 - [Headstock: alignment pin, feed lever ends and clamp screw seats](#headstock-alignment-pin-feed-lever-ends-and-clamp-screw-seats)
-- [Spindle bearings and center: small hidden details](#spindle-bearings-and-center-small-hidden-details)
+- [Spindle bearings: ball size and count](#spindle-bearings-ball-size-and-count)
 - [Round motor and bracket: lower half and mounting holes](#round-motor-and-bracket-lower-half-and-mounting-holes)
 - [Idler: bolt, washers, disc and bore](#idler-bolt-washers-disc-and-bore)
 - [Tailstock ram: length and depth of the inside thread](#tailstock-ram-length-and-depth-of-the-inside-thread)
@@ -28,22 +28,22 @@ These are the details I couldn't measure, or haven't yet. Each one lists the siz
 - [Power feed: measure a real one](#power-feed-measure-a-real-one)
 - [Lathe dog and milling table clamp: a few small details](#lathe-dog-and-milling-table-clamp-a-few-small-details)
 
-## Spindle: is the hole tapered or straight at each end?
+## Spindle: how wide is the hole at each end and in the middle?
 
 **Issue:** [#1](https://github.com/tricid/unimat-sl1000-db200-cad/issues/1)
 
 **Where:** `parts/spindle/spindle`
 
-The hole through the spindle isn't settled at either end.
+A real dead center goes fully into the spindle from both ends and is loose, so the model has a straight hole at each end, the same as the tailstock ram. How the hole is really shaped inside still isn't settled.
 
-| | Model now | Published figures |
+| Detail | Model now | What we know |
 |---|---|---|
-| Chuck end | Tapers from 8 to 7 mm over the first 15 mm | About 7.2 mm |
-| Pulley end | Straight, 6.4 mm | 6.35 to 6.5 mm |
+| Chuck end | Straight, 7.25 mm, 16.4 mm deep | A 7.17 mm shank fits loosely. The first few mm read 7.9 to 8 mm, wider than the model. Published: about 7.2 mm |
+| Middle | 6.4 mm | Published: 6.35 to 6.5 mm. It may be wider, all the way through |
+| Pulley end | Straight, 7.25 mm, 16.4 mm deep | A 7.17 mm shank fits loosely |
+| Center in the spindle | Sticks out 11.2 mm | Assumed to stop against the face, like in the tailstock |
 
-**What to check:** with the spindle out, measure the hole at both ends and at a few depths. Is each end tapered or straight, and how deep does the wider part go?
-
-The model stays as it is until this is measured.
+**What to check:** Does a 7 mm drill shank slide right through? Measure the hole at both ends, how deep the wider mouth at the chuck end goes, and how far a center sticks out when it's pushed in hard.
 
 ## Base: leadscrew hole and the inside of the tailstock-end foot
 
@@ -144,18 +144,17 @@ The model stays as it is until this is measured.
 
 **What to check:** Pull the pin and measure it. Unscrew the ball and the lever and measure both ends. Take out one bore clamp screw and measure how deep its seat is.
 
-## Spindle bearings and center: small hidden details
+## Spindle bearings: ball size and count
 
 **Issue:** [#5](https://github.com/tricid/unimat-sl1000-db200-cad/issues/5)
 
-**Where:** `parts/spindle/bearing_e13`, `parts/spindle/spindle_center`
+**Where:** `parts/spindle/bearing_e13`
 
 | Detail | Model now | What we know |
 |---|---|---|
 | Balls in each bearing | 10 balls, 4.4 mm | Ball size is scaled from a drawing, the count is a guess |
-| Center, overall length | 24.35 mm | From another owner's sketch. Its end was hidden in the scan |
 
-**What to check:** Count the balls in an open E13 bearing, and measure a center end to end.
+**What to check:** Count the balls in an open E13 bearing and measure one.
 
 ## Round motor and bracket: lower half and mounting holes
 

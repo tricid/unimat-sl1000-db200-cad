@@ -1,6 +1,6 @@
 # What still needs measuring
 
-These are the details I couldn't measure, or haven't yet. Each one lists the size in the model, what I know so far, and what to check. Most are small. If you have one of these parts apart, a reading helps a lot, along with which lathe it came from.
+These are the details I couldn't measure, or haven't yet. Each one lists the size in the model, what I know so far, and what to check. Most are small. If you have one of these parts apart, a reading helps a lot, along with which lathe it came from. Post it in the issue linked under that part.
 
 - [Spindle: is the hole tapered or straight at each end?](#spindle-is-the-hole-tapered-or-straight-at-each-end)
 - [Base: leadscrew hole and the inside of the tailstock-end foot](#base-leadscrew-hole-and-the-inside-of-the-tailstock-end-foot)
@@ -29,6 +29,8 @@ These are the details I couldn't measure, or haven't yet. Each one lists the siz
 
 ## Spindle: is the hole tapered or straight at each end?
 
+**Issue:** [#1](https://github.com/tricid/unimat-sl1000-db200-cad/issues/1)
+
 **Where:** `parts/spindle/spindle`
 
 The hole through the spindle isn't settled at either end.
@@ -44,6 +46,8 @@ The model stays as it is until this is measured.
 
 ## Base: leadscrew hole and the inside of the tailstock-end foot
 
+**Issue:** [#2](https://github.com/tricid/unimat-sl1000-db200-cad/issues/2)
+
 **Where:** `parts/bed/unimat_base`
 
 | Detail | Model now | What we know |
@@ -56,6 +60,8 @@ The model stays as it is until this is measured.
 
 ## Bed bars: confirm the overall length
 
+**Issue:** [#2](https://github.com/tricid/unimat-sl1000-db200-cad/issues/2)
+
 **Where:** `parts/bed/unimat_bed_bar`
 
 | Detail | Model now | What we know |
@@ -65,6 +71,8 @@ The model stays as it is until this is measured.
 **What to check:** Measure one bar end to end.
 
 ## Leadscrew: plain end and two lengths
+
+**Issue:** [#2](https://github.com/tricid/unimat-sl1000-db200-cad/issues/2)
 
 **Where:** `parts/bed/leadscrew`
 
@@ -79,6 +87,8 @@ The model stays as it is until this is measured.
 
 ## Saddle: hidden parts of the underside
 
+**Issue:** [#3](https://github.com/tricid/unimat-sl1000-db200-cad/issues/3)
+
 **Where:** `parts/cross-slide/saddle`
 
 | Detail | Model now | What we know |
@@ -91,6 +101,8 @@ The model stays as it is until this is measured.
 
 ## Cross slide table: feed screw thread and top height
 
+**Issue:** [#3](https://github.com/tricid/unimat-sl1000-db200-cad/issues/3)
+
 **Where:** `parts/cross-slide/cross_slide_table`
 
 | Detail | Model now | What we know |
@@ -101,6 +113,8 @@ The model stays as it is until this is measured.
 **What to check:** Look through the feed screw hole for where the thread stops. Then measure from the top of a cross-slide bar to the top of the table, and add 4 mm.
 
 ## Toolpost and T-bolt: hidden details
+
+**Issue:** [#4](https://github.com/tricid/unimat-sl1000-db200-cad/issues/4)
 
 **Where:** `parts/cross-slide/toolpost`, `toolpost_t_bolt`, `toolpost_washer`
 
@@ -116,6 +130,8 @@ The model stays as it is until this is measured.
 
 ## Headstock: alignment pin, feed lever ends and clamp screw seats
 
+**Issue:** [#5](https://github.com/tricid/unimat-sl1000-db200-cad/issues/5)
+
 **Where:** `parts/headstock`, `parts/bed/alignment_pin`
 
 | Detail | Model now | What we know |
@@ -129,6 +145,8 @@ The model stays as it is until this is measured.
 
 ## Spindle bearings and center: small hidden details
 
+**Issue:** [#5](https://github.com/tricid/unimat-sl1000-db200-cad/issues/5)
+
 **Where:** `parts/spindle/bearing_e13`, `parts/spindle/spindle_center`
 
 | Detail | Model now | What we know |
@@ -139,6 +157,8 @@ The model stays as it is until this is measured.
 **What to check:** Count the balls in an open E13 bearing, and measure the groove on a center.
 
 ## Round motor and bracket: lower half and mounting holes
+
+**Issue:** [#6](https://github.com/tricid/unimat-sl1000-db200-cad/issues/6)
 
 **Where:** `parts/motor-and-drive/round_motor_body`, `motor_bracket`
 
@@ -154,6 +174,8 @@ The model stays as it is until this is measured.
 
 ## Idler: bolt, washers, disc and bore
 
+**Issue:** [#7](https://github.com/tricid/unimat-sl1000-db200-cad/issues/7)
+
 **Where:** `parts/motor-and-drive/idler_bolt`, `idler_washer`, `idler_cover_disc`, `idler_pulley`, `idler_clamp_screw`
 
 | Detail | Model now | What we know |
@@ -168,6 +190,8 @@ The model stays as it is until this is measured.
 
 ## Tailstock ram: length and depth of the inside thread
 
+**Issue:** [#8](https://github.com/tricid/unimat-sl1000-db200-cad/issues/8)
+
 **Where:** `parts/tailstock/tailstock_ram`, `tailstock_bushing`
 
 | Detail | Model now | What we know |
@@ -179,6 +203,8 @@ The model stays as it is until this is measured.
 **What to check:** Measure the ram end to end, run a rod down the threaded hole, and measure the notch in the bushing.
 
 ## Handwheels: dial lines, knurling and hidden screw ends
+
+**Issue:** [#9](https://github.com/tricid/unimat-sl1000-db200-cad/issues/9)
 
 **Where:** `parts/handwheel`
 
@@ -193,6 +219,8 @@ The model stays as it is until this is measured.
 
 ## Three-jaw chuck: back of the body, scroll and tommy bar
 
+**Issue:** [#10](https://github.com/tricid/unimat-sl1000-db200-cad/issues/10)
+
 **Where:** `parts/three-jaw-chuck`
 
 | Detail | Model now | What we know |
@@ -205,6 +233,8 @@ The model stays as it is until this is measured.
 
 ## Drill chuck: everything inside the sleeve
 
+**Issue:** [#10](https://github.com/tricid/unimat-sl1000-db200-cad/issues/10)
+
 **Where:** `parts/drill-chuck`
 
 | Detail | Model now | What we know |
@@ -214,6 +244,8 @@ The model stays as it is until this is measured.
 **What to check:** Take a chuck apart and measure or scan the jaws, the two nut halves and the body. The outside is good.
 
 ## Name plate: thickness, rivets and lettering
+
+**Issue:** [#11](https://github.com/tricid/unimat-sl1000-db200-cad/issues/11)
 
 **Where:** `parts/name-plate`, `parts/headstock/nameplate_rivet`
 
@@ -228,6 +260,8 @@ The model stays as it is until this is measured.
 
 ## Milling column adaptor: hidden chamber
 
+**Issue:** [#12](https://github.com/tricid/unimat-sl1000-db200-cad/issues/12)
+
 **Where:** `parts/vertical-column/column_adaptor`, `vertical_column`
 
 | Detail | Model now | What we know |
@@ -239,6 +273,8 @@ The model stays as it is until this is measured.
 **What to check:** Look up inside the adaptor with a light and measure how deep both chambers are.
 
 ## Jointer: clamp screw, hole sizes and cutter thread
+
+**Issue:** [#13](https://github.com/tricid/unimat-sl1000-db200-cad/issues/13)
 
 **Where:** `accessories/1060-jointer`
 
@@ -254,6 +290,8 @@ The model stays as it is until this is measured.
 
 ## Grinding wheel guard: the original clamp screw
 
+**Issue:** [#14](https://github.com/tricid/unimat-sl1000-db200-cad/issues/14)
+
 **Where:** `accessories/1115-grinding-wheel-guard`
 
 | Detail | Model now | What we know |
@@ -264,6 +302,8 @@ The model stays as it is until this is measured.
 **What to check:** Check which screw fits the guard, and what the original looks like.
 
 ## Grinding wheel arbor: edge roundings and tommy bar hole
+
+**Issue:** [#14](https://github.com/tricid/unimat-sl1000-db200-cad/issues/14)
 
 **Where:** `accessories/grinding-wheel-arbor`
 
@@ -278,6 +318,8 @@ The model stays as it is until this is measured.
 
 ## Jigsaw: a few hidden details
 
+**Issue:** [#15](https://github.com/tricid/unimat-sl1000-db200-cad/issues/15)
+
 **Where:** `accessories/1080-jigsaw`
 
 | Detail | Model now | What we know |
@@ -291,6 +333,8 @@ The model stays as it is until this is measured.
 **What to check:** Take the saw off the lathe and measure the two holes, the groove and the clamp block.
 
 ## Circular saw: hidden holes and threads
+
+**Issue:** [#16](https://github.com/tricid/unimat-sl1000-db200-cad/issues/16)
 
 **Where:** `accessories/1240-circular-saw`
 
@@ -310,6 +354,8 @@ The model stays as it is until this is measured.
 
 ## Slow speed bracket: idler bore and slit
 
+**Issue:** [#6](https://github.com/tricid/unimat-sl1000-db200-cad/issues/6)
+
 **Where:** `accessories/1280-slow-speed-bracket`
 
 | Detail | Model now | What we know |
@@ -321,6 +367,8 @@ The model stays as it is until this is measured.
 **What to check:** Measure the idler bore, the slit and the recess.
 
 ## Power feed: measure a real one
+
+**Issue:** [#17](https://github.com/tricid/unimat-sl1000-db200-cad/issues/17)
 
 **Where:** `accessories/1290-power-feed`
 

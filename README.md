@@ -138,14 +138,14 @@ The motor is the older round type, modeled from the outside only.
 | motor_brush_cap | Brush cap | 2 |
 | motor_cable_grommet | Cable grommet | 1 |
 | sleeve_clamp_screw | Clamps the bracket to the sleeve, M6 x 25 | 1 |
-| direct_belt | Belt straight from motor to spindle, 1100 rpm | 1 |
+| direct_belt | Belt straight from motor to spindle, 1100 rpm. Hidden in the lathe assembly | 1 |
 
-These are for the slowest standard speed, 365 rpm. They are in the lathe assembly but hidden. Show them and hide `direct_belt` to see that setup.
+The lathe assembly runs over the idler at the slowest standard speed, 365 rpm: motor small step to idler large step, then idler small step to spindle large step. For 1100 rpm, hide `motor_belt` and `spindle_belt` and show `direct_belt`.
 
 | File | Part | Qty |
 |---|---|---|
-| motor_belt | Belt, motor to idler | 1 |
-| spindle_belt | Belt, idler to spindle | 1 |
+| motor_belt | Belt, motor to idler, 5 mm round | 1 |
+| spindle_belt | Belt, idler to spindle, 5 mm round | 1 |
 | idler_pulley | Three-step idler pulley | 1 |
 | idler_bearing | Bearing, 6 x 19 x 6 | 2 |
 | idler_bolt | Idler shaft bolt, M6 | 1 |

@@ -281,7 +281,7 @@ Folders start with the 1969 US catalog number, where there is one. Click a pictu
 | `1115-grinding-wheel-guard` | guard_assembly (open this to see it put together), grinding_wheel_guard, guard_clamp_screw |
 | `1210-milling-table` | milling_table, milling_clamp_assembly (open this to see the clamp put together), milling_clamp. It also uses jigsaw_screw_m6x20 and the toolpost's T-bolt, washer and nut |
 | `1240-circular-saw` | saw_assembly (open this to see it put together), saw_table, saw_table_crosshatch (the same table with the cast cross-hatch pattern drawn), saw_fence, saw_fence_screw, saw_guard, saw_guard_strip, saw_guard_pin, saw_arbor, saw_arbor_screw, saw_bracket, saw_t_nut (2). It also uses the grinding wheel arbor's washer and a few of the lathe's screws and nuts, and jigsaw_pin_4x60 locks the arbor on the spindle |
-| `1280-slow-speed-bracket` | slow_speed_bracket_assembly (open this to see it put together), motor_bracket_two_idler, slow_speed_idler_bolt (2), slow_speed_idler_nut (2), slow_speed_idler_disc (2). It also uses the lathe's idler_pulley (2), idler_bearing (4), idler_clamp_screw (2) and sleeve_clamp_screw |
+| `1280-slow-speed-bracket` | slow_speed_bracket_assembly (open this to see it put together), motor_bracket_two_idler. It also uses the lathe's idler_pulley (2), idler_bearing (4), idler_bolt (2), idler_nut (2), idler_cover_disc (2), idler_clamp_screw (2) and sleeve_clamp_screw |
 | `1290-power-feed` | power_feed_assembly (open this to see it put together), power_feed_nut, feed_base_plate_left, feed_base_plate_right, feed_bearing_block (2), feed_bushing (2), feed_oiler (2), feed_shaft, feed_shaft_pin (2), feed_pulley, feed_belt, feed_worm, feed_worm_wheel_shaft, feed_pinion_gear, feed_swing_arm, feed_arm_spring, feed_disc_spring, feed_cam_stud, feed_cam_lever, feed_ball_knob, feed_handwheel_toothed, feed_ring_8, feed_ring_14, feed_roll_pin (2), feed_screw_m4x8 (2), feed_screw_m6x16 (2), feed_washer_m4 (2) |
 | `1311-raising-block` | raising_block |
 | `grinding-wheel-arbor` | arbor_assembly (open this to see it put together), arbor_body, arbor_washer, arbor_screw |
@@ -343,7 +343,7 @@ To add a part, put a row in the first table and say whether it has been tried.
 | **Raising block** | All of it | Nothing |
 | **Grinding wheel guard** | Everything but the screw hole | Clamp screw: the original was missing ([#14](https://github.com/tricid/unimat-sl1000-db200-cad/issues/14)) |
 | **Grinding wheel arbor** | None | All three parts: edge roundings, one hidden hole ([#14](https://github.com/tricid/unimat-sl1000-db200-cad/issues/14)) |
-| **Slow speed bracket** | Idler bolts and nuts | Bracket: idler bore, slit, screw recess. Cover discs: thickness and hole ([#6](https://github.com/tricid/unimat-sl1000-db200-cad/issues/6)) |
+| **Slow speed bracket** | None | Bracket: idler bore, slit, screw recess ([#6](https://github.com/tricid/unimat-sl1000-db200-cad/issues/6)) |
 | **Power feed** | Nut | Everything else: drawn from Emco's drawing ([#17](https://github.com/tricid/unimat-sl1000-db200-cad/issues/17)) |
 | **Lathe dog** | None | Dog and its screw: threaded hole, screw tip ([details](open_checks.md#lathe-dog-and-milling-table-clamp-a-few-small-details)) |
 

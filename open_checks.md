@@ -348,10 +348,9 @@ A real dead center goes fully into the spindle from both ends and is loose, so t
 |---|---|---|
 | Bore for the idler bearing | 19 mm | From a drawing, and it fits a 626 bearing |
 | Slit in the idler clamp | 1.1 mm | From a scan with the screws tightened. The outer one scans narrower |
-| Cover disc | 18 mm, 0.5 mm thick, 6.2 mm hole | The diameter is from a scan. The thickness and hole are not measured |
 | Recess for the clamp screw head | 10.6 mm | The scan shows only a notch |
 
-**What to check:** Measure the idler bore, the disc thickness and hole, and the recess.
+**What to check:** Measure the idler bore and the recess.
 
 ## Power feed: measure a real one
 

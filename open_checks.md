@@ -150,12 +150,13 @@ A real dead center goes fully into the spindle from both ends and is loose, so t
 | Detail | Model now | What we know |
 |---|---|---|
 | Lower half of the motor | Same shape as the upper half | Not scanned |
-| Mounting hole spacing | 42 mm | A bracket drawing says 42, another owner's note 42.5, and screw heads on another bracket scan at 41 |
-| Bracket opening for the motor boss | 31 mm | The drawing says 32, but is drawn at 30.2 to 31.2 |
+| Mounting hole spacing on the motor | 42 mm | The bracket's holes are 42 apart, from a scan. The motor's own holes are not measured |
+| Slit in the bracket's idler clamp | 1.5 mm | From a scan with no screw in the clamp |
+| Recess for the bracket's sleeve clamp screw head | 10.6 mm | The scan shows only a notch |
 | Brush caps | 3 mm thick, slot 1.5 x 1.2 mm | Only the outside diameter is measured |
 | Cable hole in the grommet | 6 mm | Not measured |
 
-**What to check:** With the motor off its bracket, measure the hole spacing and the opening, then compare the underside of the motor with the model.
+**What to check:** With the motor off its bracket, measure the hole spacing on the motor, then compare the underside of the motor with the model.
 
 ## Idler: bolt, washers, disc and bore
 
@@ -165,11 +166,11 @@ A real dead center goes fully into the spindle from both ends and is loose, so t
 
 | Detail | Model now | What we know |
 |---|---|---|
-| Idler bolt | 38 mm under the head, slot 1.6 x 1.4 mm | Read from a scan of another idler |
-| Washers | 6.2 mm hole | Not measured |
-| Cover disc | 18.6 mm, 0.5 mm thick | Not measured |
+| Idler bolt | 39 mm under the head, plain round head 10 x 3.4 mm | From scans of two idlers on a slow speed bracket. The factory drawing shows a slotted head |
+| Washers | Left out of the lathe | The factory drawing shows two. Scans of two idlers show none, but anything between the bearings and the disc is hidden |
+| Cover disc | 18 mm, 0.5 mm thick, 6.2 mm hole | The diameter is from the same scans. The thickness and hole are not measured |
 | Idler pulley | 6 mm bore, 0.5 mm raised ring against the bearing | Not measured |
-| Clamp screw | M6 x 20 | The bracket is 21.5 mm wide there |
+| Clamp screw | M6 x 20 | The bracket is 21.3 mm wide there, from a scan |
 
 **What to check:** Take the idler apart and measure each piece.
 

@@ -150,7 +150,7 @@ The lathe assembly runs over the idler at the slowest standard speed, 365 rpm: m
 | idler_bearing | Bearing, 6 x 19 x 6 | 2 |
 | idler_bolt | Idler shaft bolt, M6 | 1 |
 | idler_nut | Nut, M6 | 1 |
-| idler_washer | Washer | 2 |
+| idler_washer | Washer. The factory drawing shows two on the idler bolt, but my scanned idlers show none | 0 |
 | idler_cover_disc | Cover disc | 1 |
 | idler_clamp_screw | M6 x 20 | 1 |
 

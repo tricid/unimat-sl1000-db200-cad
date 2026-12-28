@@ -378,9 +378,8 @@ A real dead center goes fully into the spindle from both ends and is loose, so t
 |---|---|---|
 | Dog, screw hole | M5, threaded right through | The screw was in it |
 | Dog screw, chamfer at the tip | 0.5 mm | A guess |
-| Clamp, width | 20 mm | Only one side was scanned, 10.0 from the center of the screw |
-| Clamp, screw hole | M6, threaded right through | The screw was in it |
+| Clamp, screw hole | M6, threaded right through | Another owner's drawing gives M6. The screw was in it, so I couldn't see how far the thread runs |
 | Clamp, edge rounding | 0.3 mm | A guess from the scan |
-| Clamp's bolt, washer and nut | The toolpost's, as stand-ins | I haven't measured the originals |
+| Clamp's rod, washer and nut | M6 x 50 rod, 12 x 1.6 mm washer with a 6.4 mm hole, 4.8 mm thick nut | The rod and the washer's outside and thickness are from another owner's drawing. The washer's hole and the nut's thickness are standard sizes. I haven't measured the originals |
 
-**What to check:** Measure across the clamp. Take the screw out of the dog and the clamp and see if the threads run right through. If you have the clamp's own bolt, washer and nut, measure those too.
+**What to check:** Take the screw out of the dog and the clamp and see if the threads run right through. If you have the clamp's own rod, washer and nut, measure those too.
